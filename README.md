@@ -15,7 +15,7 @@ półprzewodnikowych ogniw słonecznych”.
 ## Status
 
 Kod źródłowy oraz wersja programu dla systemu Windows (plik exe z folderem
-`data`) zostaną zamieszczone w tym repozytorium **3 stycznia 2027 r.**
+`data`) zostaną zamieszczone w tym repozytorium do **31 stycznia 2027 r.**
 
 ## Licencja
 
